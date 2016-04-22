@@ -18,11 +18,5 @@ Iniciar uma aplicação com ionic é muito simples. Basta digitar dentro do dire
 ##Como foi criado este projeto?
 Primeiramente criamos o projeto como explica acima, entretanto utilizamos o template _sidemenu_, que já providencia toda a estrutura para aplicativos com menu lateral. Desta forma o Ionic gera a pasta da aplicação com todas as subpastas necessárias ao projeto. A pasta que você irá utilizar o tempo todo é a pasta _www_. Dentro dela ficam os arquivos HTML, CSS e Javascript diretamente relacionados com a aparência e o funcionamento do seu app. As outras pastas e arquivos são utilizados para a simulação do app em plataformas android ou IOS e para configurações gerais.
 
-####Estrutura das Pastas do Projeto
-![EstruturaProjetoImg](https://github.com/LEDS/mapabem-mobile/blob/master/img wiki/estruturaprojeto.PNG)
-
-####Estrutura da Pasta WWW
-![EstruturaWWWImg](https://github.com/LEDS/mapabem-mobile/blob/master/img wiki/estruturawww.PNG)
-
 ##Proximos Passos
 No menu ao lado estão alguns tópicos descrevendo com um pouco mais de detalhes alguns arquivos, configurações e desafios que tivemos ao longo do desenvolvimento deste projeto. Basta selecionar um tópico e explorar um pouco mais. Vamos lá?
